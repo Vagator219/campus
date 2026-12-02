@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusKart</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-indigo-50 text-slate-800 font-sans">
+
+  <!-- Navbar -->
+  <nav class="bg-indigo-950 text-white">
+    <div class="max-w-6xl mx-auto px-6 py-3 flex items-center justify-between">
+      <a href="#" class="text-lg font-bold">Campus<span class="text-amber-400">Kart</span></a>
+      <div class="flex gap-5 text-sm">
+        <a href="#products" class="hover:text-amber-400">Shop</a>
+        <a href="#" class="hover:text-amber-400">Cart (0)</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Sale Banner -->
+  <header class="bg-indigo-600 text-white">
+    <div class="max-w-6xl mx-auto px-6 py-16 flex flex-col md:flex-row items-center justify-between gap-10">
+      <div class="text-center md:text-left">
+        <h1 class="text-5xl font-extrabold mb-3">College Sale</h1>
+        <p class="text-sm mb-6">Up to 50% off on bags, books and more</p>
+        <a href="#products" class="inline-block bg-amber-400 hover:bg-amber-300 text-indigo-950 text-sm font-bold px-5 py-2 rounded-md">Shop Now</a>
+      </div>
+      <div class="w-48 h-48 md:w-56 md:h-56 bg-amber-400 text-indigo-950 rounded-xl flex items-center justify-center text-2xl font-extrabold shadow-lg">
+        50% OFF
+      </div>
+    </div>
+  </header>
+
+  <!-- Feature Boxes -->
+  <section class="max-w-6xl mx-auto px-6 py-6 grid grid-cols-1 sm:grid-cols-3 gap-4">
+    <div class="bg-white rounded-lg shadow-sm py-4 text-center">
+      <p class="font-bold text-indigo-600 text-lg">Free</p>
+      <p class="text-xs text-slate-600">Delivery</p>
+    </div>
+    <div class="bg-white rounded-lg shadow-sm py-4 text-center">
+      <p class="font-bold text-indigo-600 text-lg">7-Day</p>
+      <p class="text-xs text-slate-600">Returns</p>
+    </div>
+    <div class="bg-white rounded-lg shadow-sm py-4 text-center">
+      <p class="font-bold text-indigo-600 text-lg">COD</p>
+      <p class="text-xs text-slate-600">Available</p>
+    </div>
+  </section>
+
+  <!-- Product Grid (8 cards) -->
+  <main id="products" class="max-w-6xl mx-auto px-6 py-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+    <div class="bg-white rounded-xl shadow-sm p-3">
+      <div class="h-28 bg-indigo-100 rounded-md flex items-center justify-center text-2xl font-semibold text-indigo-700">Backpack</div>
+      <h3 class="text-xs font-bold mt-3">Backpack</h3>
+      <p class="text-xs font-bold">Rs. 799 <span class="line-through text-slate-400">1299</span></p>
+      <button class="mt-2 w-full bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold py-2 rounded-md">Add to Cart</button>
+    </div>
+
+    <div class="bg-white rounded-xl shadow-sm p-3">
+      <div class="h-28 bg-indigo-100 rounded-md flex items-center justify-center text-2xl font-semibold text-indigo-700">Notebooks</div>
+      <h3 class="text-xs font-bold mt-3">Notebook Set</h3>
+      <p class="text-xs font-bold">Rs. 199 <span class="line-through text-slate-400">299</span></p>
+      <button class="mt-2 w-full bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold py-2 rounded-md">Add to Cart</button>
+    </div>
+
+    <div class="bg-white rounded-xl shadow-sm p-3">
+      <div class="h-28 bg-indigo-100 rounded-md flex items-center justify-center text-3xl font-semibold text-indigo-700">Bottle</div>
+      <h3 class="text-xs font-bold mt-3">Water Bottle</h3>
+      <p class="text-xs font-bold">Rs. 349 <span class="line-through text-slate-400">499</span></p>
+      <button class="mt-2 w-full bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold py-2 rounded-md">Add to Cart</button>
+    </div>
+
+    <div class="bg-white rounded-xl shadow-sm p-3">
+      <div class="h-28 bg-indigo-100 rounded-md flex items-center justify-center text-2xl font-semibold text-indigo-700">Earphones</div>
+      <h3 class="text-xs font-bold mt-3">Earphones</h3>
+      <p class="text-xs font-bold">Rs. 599 <span class="line-through text-slate-400">999</span></p>
+      <button class="mt-2 w-full bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold py-2 rounded-md">Add to Cart</button>
+    </div>
+
+    <div class="bg-white rounded-xl shadow-sm p-3">
+      <div class="h-28 bg-indigo-100 rounded-md flex items-center justify-center text-2xl font-semibold text-indigo-700">Desk Lamp</div>
+      <h3 class="text-xs font-bold mt-3">LED Desk Lamp</h3>
+      <p class="text-xs font-bold">Rs. 449 <span class="line-through text-slate-400">699</span></p>
+      <button class="mt-2 w-full bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold py-2 rounded-md">Add to Cart</button>
+    </div>
+
+    <div class="bg-white rounded-xl shadow-sm p-3">
+      <div class="h-28 bg-indigo-100 rounded-md flex items-center justify-center text-2xl font-semibold text-indigo-700">Calculator</div>
+      <h3 class="text-xs font-bold mt-3">Scientific Calculator</h3>
+      <p class="text-xs font-bold">Rs. 399 <span class="line-through text-slate-400">599</span></p>
+      <button class="mt-2 w-full bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold py-2 rounded-md">Add to Cart</button>
+    </div>
+
+    <div class="bg-white rounded-xl shadow-sm p-3">
+      <div class="h-28 bg-indigo-100 rounded-md flex items-center justify-center text-2xl font-semibold text-indigo-700">Pen Set</div>
+      <h3 class="text-xs font-bold mt-3">Gel Pen Set</h3>
+      <p class="text-xs font-bold">Rs. 129 <span class="line-through text-slate-400">199</span></p>
+      <button class="mt-2 w-full bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold py-2 rounded-md">Add to Cart</button>
+    </div>
+
+    <div class="bg-white rounded-xl shadow-sm p-3">
+      <div class="h-28 bg-indigo-100 rounded-md flex items-center justify-center text-2xl font-semibold text-indigo-700">Sleeve</div>
+      <h3 class="text-xs font-bold mt-3">Laptop Sleeve</h3>
+      <p class="text-xs font-bold">Rs. 549 <span class="line-through text-slate-400">899</span></p>
+      <button class="mt-2 w-full bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold py-2 rounded-md">Add to Cart</button>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-indigo-950 text-white text-center py-5 text-xs">
+    <p>© 2026 CampusKart</p>
+    <div class="mt-2 flex justify-center gap-4">
+      <a href="#" class="hover:text-amber-400">About</a>
+      <a href="#" class="hover:text-amber-400">Contact</a>
+    </div>
+  </footer>
+
+</body>
+</html>
